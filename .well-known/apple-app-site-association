@@ -1,0 +1,24 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["TEAMID.com.nayantech.app"],
+        "components": [
+          {
+            "/": "/app/*",
+            "comment": "TEMPLATE ONLY. Replace TEAMID with the Apple Developer Team ID and replace com.nayantech.app with the real bundle identifier before enabling Universal Links. This component is a placeholder for https://your-domain/app/* . Apple ignores the comment key when matching links. Delete or rewrite the path so it matches a real route."
+          },
+          {
+            "/": "/open/*",
+            "comment": "TEMPLATE ONLY. Placeholder for shared-content links such as https://your-domain/open/* . Delete this component if the app does not use that path."
+          },
+          {
+            "/": "/app/preview",
+            "exclude": true,
+            "comment": "TEMPLATE ONLY. Example of a path that should stay in the browser instead of opening the app. Delete this exclusion if it does not match a real page."
+          }
+        ]
+      }
+    ]
+  }
+}
